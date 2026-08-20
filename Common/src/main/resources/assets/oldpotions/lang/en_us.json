@@ -1,0 +1,5 @@
+{
+  "config.oldpotions.title": "Old Potions options",
+  "config.oldpotions.option.enable_glint": "Potion glint",
+  "config.oldpotions.option.old_colors": "Old potion colors"
+}

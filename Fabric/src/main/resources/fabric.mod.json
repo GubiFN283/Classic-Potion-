@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "oldpotions",
+  "version": "${version}",
+  "name": "Old Potions",
+  "description": "Bring back old potion colours and enchantment glint",
+  "authors": [ "Abbie" ],
+  "contact": {
+    "homepage": "https://github.com/Abbie5/oldpotions",
+    "sources": "https://github.com/Abbie5/oldpotions",
+    "issues": "https://github.com/Abbie5/oldpotions/issues"
+  },
+  "license": "LGPL-3.0",
+  "icon": "pack.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [ "cc.abbie.oldpotions.fabric.OldPotionsClient" ],
+    "modmenu": [ "cc.abbie.oldpotions.fabric.compat.modmenu.ModMenuIntegration" ]
+  },
+  "mixins": [
+    "oldpotions_common.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16",
+    "minecraft": ">=1.21.11"
+  }
+}
